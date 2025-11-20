@@ -14,7 +14,7 @@ const App = () => {
 
         // ReqRes has only 2 pages
         for (let p = 1; p <= 2; p++) {
-          const res = await fetch(`/api/api/users?page=${p}`);
+          const res = await fetch(`/api/users?page=${p}`);
           const data = await res.json();
           all = [...all, ...data.data];
         }
